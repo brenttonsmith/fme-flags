@@ -1,0 +1,9 @@
+fmeResource:
+  entityType: SEGMENT
+  name: PostManGitxSegment
+  description: gitx postman test segment
+  trafficType: user
+  tags: []
+  owners:
+  - type: user
+    id: RXUnxKTgSq-UDl5YlsXVjA
