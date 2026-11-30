@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
-  description: omit 1796065921907
+  description: viewer 1796065945153
   trafficType: user
   rolloutStatus: Pre-Production
   tags: []
