@@ -4,5 +4,6 @@ fmeResource:
   description: desc 1796065795288
   trafficType: user
   rolloutStatus: Pre-Production
-  tags: []
+  tags:
+  - gitxtag3280
   owners: []
