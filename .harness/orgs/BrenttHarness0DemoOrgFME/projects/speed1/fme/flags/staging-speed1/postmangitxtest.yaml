@@ -14,6 +14,6 @@ fmeResource:
     defaultTreatment: true
   defaultRule:
   - treatment: "on"
-    size: 12
+    size: 26
   - treatment: "off"
-    size: 88
+    size: 74
