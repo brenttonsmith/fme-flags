@@ -7,7 +7,7 @@ fmeResource:
   impressionsDisabled: false
   treatments:
   - name: "on"
-    description: on - stage
+    description: on - stage test
     baseline: false
     defaultTreatment: false
   - name: "off"
