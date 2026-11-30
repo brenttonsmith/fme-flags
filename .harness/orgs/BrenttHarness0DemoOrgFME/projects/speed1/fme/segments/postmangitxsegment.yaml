@@ -1,7 +1,7 @@
 fmeResource:
   entityType: SEGMENT
   name: PostManGitxSegment
-  description: gitx postman test segment
+  description: gitx-seg-20261130202119
   trafficType: user
   tags: []
   owners:
