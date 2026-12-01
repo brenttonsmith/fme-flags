@@ -1,8 +1,9 @@
 fmeResource:
   entityType: SEGMENT
   name: PostManGitxSegment
-  description: gitx-g2u-20261201213219
+  description: gitx-g2u-20261201213158
   trafficType: user
+  tags: []
   owners:
   - type: user
     id: BRu4z2WtTzKb1wic-6N6Og
