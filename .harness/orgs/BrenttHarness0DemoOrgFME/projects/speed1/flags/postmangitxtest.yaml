@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
-  description: inline-after-disable 1796065953280 - edited in git
+  description: gitx-g2u-20261201194834
   trafficType: user
   rolloutStatus: Pre-Production
   tags: []
