@@ -1,4 +1,6 @@
 
   description: gitx-g2u-20261201204725
   name: renamed-in-git-20261201204725
-  trafficType: no-such-traffic-type
+
+  bad: [unclosed
+   : : :
