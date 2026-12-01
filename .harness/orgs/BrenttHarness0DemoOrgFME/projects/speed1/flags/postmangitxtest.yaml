@@ -1,4 +1,4 @@
-fmeResource:
+notFmeResource:
   entityType: FEATURE_FLAG
   name: "renamed-in-git-20261201171208"
   tags: []
@@ -6,6 +6,3 @@ fmeResource:
   trafficType: user
   rolloutStatus: Pre-Production
   owners: []
-
-  bad: [unclosed
-   : : :
