@@ -3,7 +3,7 @@ fmeResource:
   flagRef: gitxpm20261201171719
   environment: Staging-speed1
   status: active
-  killed: false
+  killed: true
   impressionsDisabled: false
   treatments:
   - name: "on"
