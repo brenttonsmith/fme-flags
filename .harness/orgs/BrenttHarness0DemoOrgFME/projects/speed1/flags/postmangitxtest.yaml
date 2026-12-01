@@ -3,6 +3,9 @@ fmeResource:
   name: renamed-in-git-20261201174846
   tags: []
   description: gitx-g2u-20261201174846
-  trafficType: no-such-traffic-type
+  trafficType: user
   rolloutStatus: Pre-Production
   owners: []
+
+  bad: [unclosed
+   : : :
