@@ -1,0 +1,8 @@
+fmeResource:
+  entityType: "FEATURE_FLAG"
+  name: "gitxpm20261201171931"
+  tags: []
+  description: "gitx-g2u-20261201171527"
+  trafficType: "no-such-traffic-type"
+  rolloutStatus: Pre-Production
+  owners: []
