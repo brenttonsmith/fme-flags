@@ -1,4 +1,4 @@
-fmeResource:
+notFmeResource:
   entityType: FEATURE_FLAG_DEFINITION
   flagRef: some-other-flag
   environment: Staging-speed1
@@ -17,6 +17,3 @@ fmeResource:
     size: 12
   - treatment: "off"
     size: 88
-
-  bad: [unclosed
-   : : :
