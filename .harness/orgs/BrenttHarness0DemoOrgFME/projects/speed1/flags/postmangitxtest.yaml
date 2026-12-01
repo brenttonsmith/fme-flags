@@ -1,8 +1,8 @@
 fmeResource:
   entityType: FEATURE_FLAG
-  name: PostManGitxTest
+  name: renamed-in-git-20261201192822
   tags: []
-  description: gitx-g2u-20261201192534
+  description: gitx-g2u-20261201192822
   trafficType: user
-  rolloutStatus: no-such-status-xyz
+  rolloutStatus: Pre-Production
   owners: []
