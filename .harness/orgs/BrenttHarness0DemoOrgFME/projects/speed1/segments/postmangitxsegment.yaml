@@ -2,10 +2,13 @@ fmeResource:
   entityType: SEGMENT
   name: renamed-in-git-20261201213245
   description: gitx-g2u-20261201213245
-  trafficType: no-such-traffic-type
+  trafficType: user
   tags:
   - gitx-pm-b
   - gitx-pm-a
   owners:
   - type: user
     id: BRu4z2WtTzKb1wic-6N6Og
+
+  bad: [unclosed
+   : : :
