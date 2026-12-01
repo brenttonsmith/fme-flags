@@ -1,0 +1,8 @@
+fmeResource:
+  entityType: FEATURE_FLAG
+  name: renamed-in-git-20261201194937
+  tags: []
+  description: gitx-g2u-20261201195235
+  trafficType: user
+  rolloutStatus: Pre-Production
+  owners: []
