@@ -1,10 +1,8 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
-  description: baseline
+  description: This is a test for Gitx run via Postman
   trafficType: user
   rolloutStatus: Internal Testing
   tags: []
-  owners:
-  - type: 'user'
-    id: 'BRu4z2WtTzKb1wic-6N6Og'
+  owners: []
