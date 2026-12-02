@@ -3,9 +3,6 @@ fmeResource:
   name: PostManGitxTest
   description: combo 1796182222297
   trafficType: user
-  rolloutStatus: Internal Testing
-  tags:
-  - combo297
-  owners:
-  - type: user
-    id: BRu4z2WtTzKb1wic-6N6Og
+  rolloutStatus: Ramping
+  tags: []
+  owners: []
