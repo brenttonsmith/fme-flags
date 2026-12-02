@@ -1,8 +1,10 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
-  description: probe m11 1796179438845
+  description: probe m04 1796179490914
   trafficType: user
   rolloutStatus: Internal Testing
   tags: []
-  owners: []
+  owners:
+  - type: user
+    id: BRu4z2WtTzKb1wic-6N6Og
