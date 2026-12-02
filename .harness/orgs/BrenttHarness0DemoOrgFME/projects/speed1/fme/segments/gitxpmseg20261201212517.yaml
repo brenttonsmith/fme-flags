@@ -1,7 +1,7 @@
 fmeResource:
   entityType: SEGMENT
   name: gitxpmseg20261201212517
-  description: gitx-g2u-20261201212156
+  description: "this is an updated description with quotes"
   trafficType: user
   tags:
   - gitx-pm-b
