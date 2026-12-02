@@ -1,11 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
-  description: combo 1796176940408
   trafficType: user
   rolloutStatus: Pre-Production
-  tags:
-  - combo408
-  owners:
-  - type: user
-    id: BRu4z2WtTzKb1wic-6N6Og
+  tags: []
+  owners: []
