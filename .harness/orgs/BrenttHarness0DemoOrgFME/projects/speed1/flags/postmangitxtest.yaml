@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
-  description: conc-B 1796177055714
+  description: desc 1796177747221
   trafficType: user
   rolloutStatus: Pre-Production
   tags: []
