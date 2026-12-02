@@ -1,8 +1,0 @@
-fmeResource:
-  entityType: FEATURE_FLAG
-  name: gitxpm20261201171719
-  description: gitx-g2u-20261201171527
-  trafficType: user
-  rolloutStatus: Internal Testing
-  tags: []
-  owners: []
