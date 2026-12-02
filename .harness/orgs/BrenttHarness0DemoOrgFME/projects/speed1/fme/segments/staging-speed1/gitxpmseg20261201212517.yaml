@@ -1,0 +1,5 @@
+fmeResource:
+  entityType: SEGMENT_DEFINITION
+  segmentRef: gitxpmseg20261201212517
+  environment: Staging-speed1
+  status: active
