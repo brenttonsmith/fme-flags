@@ -3,3 +3,6 @@ fmeResource:
   segmentRef: gitxpmseg20261201212517
   environment: Staging-speed1
   status: active
+  keys:
+  - bob
+  - jim
