@@ -4,5 +4,8 @@ fmeResource:
   description: This is a test for Gitx run via Postman
   trafficType: user
   rolloutStatus: Internal Testing
-  tags: []
-  owners: []
+  tags:
+  - tag0
+  owners:
+  - type: user
+    id: q2LDluxuSMiR6BLLr5qvYA
