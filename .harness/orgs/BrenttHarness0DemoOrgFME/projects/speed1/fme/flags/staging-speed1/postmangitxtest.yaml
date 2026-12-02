@@ -3,7 +3,7 @@ undefinedfmeResource:
   flagRef: some-other-flag
   environment: Staging-speed1
   status: active
-  killed: false
+  killed: true
   impressionsDisabled: false
   treatments:
   - name: "on"
