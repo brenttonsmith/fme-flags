@@ -4,5 +4,7 @@ fmeResource:
   description: baseline
   trafficType: user
   rolloutStatus: Internal Testing
-  tags: ["alpha", "beta"]
+  tags: 
+    - "alpha"
+    - "beta"
   owners: []
