@@ -4,7 +4,7 @@ undefinedfmeResource:
   environment: Staging-speed1
   status: active
   killed: false
-  impressionsDisabled: false
+  impressionsDisabled: true
   treatments:
   - name: "on"
     baseline: false
