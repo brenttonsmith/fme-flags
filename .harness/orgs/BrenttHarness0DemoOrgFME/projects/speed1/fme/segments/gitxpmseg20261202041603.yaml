@@ -1,0 +1,11 @@
+fmeResource:
+  entityType: SEGMENT
+  name: gitxpmseg20261202041603
+  description: gitx-g2u-20261202041453
+  trafficType: no-such-traffic-type
+  tags:
+  - gitx-pm-b
+  - gitx-pm-a
+  owners:
+  - type: user
+    id: BRu4z2WtTzKb1wic-6N6Og
