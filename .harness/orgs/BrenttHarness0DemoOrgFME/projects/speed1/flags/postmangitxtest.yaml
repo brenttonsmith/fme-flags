@@ -3,6 +3,6 @@ fmeResource:
   name: PostManGitxTest
   description: baseline
   trafficType: user
-  rolloutStatus: "Ramping"
-  tags: []
+  rolloutStatus: Internal Testing
+  tags: [alpha, beta]
   owners: []
