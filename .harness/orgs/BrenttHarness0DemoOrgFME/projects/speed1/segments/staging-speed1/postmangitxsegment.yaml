@@ -4,4 +4,5 @@ fmeResource:
   environment: Staging-speed1
   status: active
   keys:
-  - gitxpm-k9
+  - gitxpm-key-a
+  - gitxpm-key-b
