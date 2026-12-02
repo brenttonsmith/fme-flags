@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
-  description: conc-A 1796180716139
+  description: inline-after-disable 1796180719382
   trafficType: user
   rolloutStatus: Ramping
   tags: []
