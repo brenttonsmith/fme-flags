@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
-  description: inline-after-disable 1796178033440
+  description: desc 1796178865136
   trafficType: user
   rolloutStatus: Pre-Production
   tags: []
