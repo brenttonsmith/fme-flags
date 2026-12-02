@@ -17,3 +17,6 @@ fmeResource:
     size: 78
   - treatment: "off"
     size: 22
+
+  bad: [unclosed
+   : : :
