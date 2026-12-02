@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
-  description: "probe: a # b 1796181889653"
+  description: "probe \"q\" 1796181889653"
   trafficType: user
   rolloutStatus: Internal Testing
   tags: []
