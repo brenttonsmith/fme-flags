@@ -3,4 +3,4 @@ fmeResource:
   segmentRef: PostManGitxSegment
   environment: Staging-speed1
   status: active
-  keys: []
+  keys: ["<b>bad</b>"]
