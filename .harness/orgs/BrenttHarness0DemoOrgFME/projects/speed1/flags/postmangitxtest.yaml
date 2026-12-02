@@ -6,5 +6,5 @@ fmeResource:
   rolloutStatus: Internal Testing
   tags: []
   owners:
-  - type: user
-    id: "BRu4z2WtTzKb1wic-6N6Og"
+  - type: 'user'
+    id: 'BRu4z2WtTzKb1wic-6N6Og'
