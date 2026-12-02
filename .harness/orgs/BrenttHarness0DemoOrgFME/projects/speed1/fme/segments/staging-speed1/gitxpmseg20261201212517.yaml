@@ -5,5 +5,4 @@ fmeResource:
   status: active
   keys:
   - bob
-  - jim
   - <div>Junior</div>
