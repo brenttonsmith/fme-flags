@@ -1,7 +1,10 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
+  description: omit 1796182249321
   trafficType: user
   rolloutStatus: Ramping
   tags: []
-  owners: []
+  owners:
+  - type: user
+    id: BRu4z2WtTzKb1wic-6N6Og
