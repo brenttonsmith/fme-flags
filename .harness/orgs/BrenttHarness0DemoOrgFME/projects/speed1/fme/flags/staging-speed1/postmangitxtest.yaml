@@ -1,4 +1,4 @@
-undefinedfmeResource:
+fmeResource:
   entityType: FEATURE_FLAG_DEFINITION
   flagRef: PostManGitxTest
   environment: Staging-speed1
