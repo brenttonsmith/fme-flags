@@ -5,4 +5,4 @@ fmeResource:
   description: gitx-g2u-20261203162446
   trafficType: user
   rolloutStatus: Ramping
-  owners: []
+  owners: [{type: "user",id: "BRu4z2WtTzKb1wic-6N6Og"}]
