@@ -4,7 +4,7 @@ fmeResource:
   description: "this is a description of the flag metadata, updated in UI, pushed\
     \ to git branch"
   trafficType: user
-  rolloutStatus: Internal Testing
+  rolloutStatus: Killed
   tags:
   - tag1
   owners:
