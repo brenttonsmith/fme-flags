@@ -1,2 +1,3 @@
 
-  status: not-a-status
+  status: active
+  killed: true
