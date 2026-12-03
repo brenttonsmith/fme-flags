@@ -2,4 +2,4 @@
   status: active
   killed: false
   impressionsDisabled: false
-  flagSets: [no-such-flag-set-xyz]
+  flagRef: some-other-flag
