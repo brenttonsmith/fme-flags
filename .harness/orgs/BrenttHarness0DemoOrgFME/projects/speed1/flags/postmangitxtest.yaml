@@ -1,8 +1,8 @@
-notFmeResource:
+fmeResource:
   entityType: FEATURE_FLAG
   name: renamed-in-git-20261203180527
   tags: []
-  description: gitx-g2u-20261203180527
+  description: gitx-g2u-20261203180844
   trafficType: user
   rolloutStatus: Ramping
   owners: []
