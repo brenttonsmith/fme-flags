@@ -1,7 +1,7 @@
-notFmeResource:
+fmeResource:
   entityType: SEGMENT
   name: renamed-in-git-20261203170422
-  description: gitx-g2u-20261203170422
+  description: gitx-g2u-20261203170800
   trafficType: user
   tags:
   - gitx-pm-b
