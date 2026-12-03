@@ -4,8 +4,5 @@ fmeResource:
   description: combo 1796314791832
   trafficType: user
   rolloutStatus: Ramping
-  tags:
-  - combo832
-  owners:
-  - type: user
-    id: BRu4z2WtTzKb1wic-6N6Og
+  tags: []
+  owners: []
