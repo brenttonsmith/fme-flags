@@ -1,9 +1,10 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: FirstFlag
-  description: this is a description of the flag metadata
+  description: "this is a description of the flag metadata, updated in UI, pushed\
+    \ to git branch"
   trafficType: user
-  rolloutStatus: Pre-Production
+  rolloutStatus: External Beta
   tags:
   - tag1
   owners:
