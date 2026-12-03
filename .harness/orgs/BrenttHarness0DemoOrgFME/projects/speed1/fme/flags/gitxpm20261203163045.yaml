@@ -1,0 +1,8 @@
+fmeResource:
+  entityType: FEATURE_FLAG
+  name: gitxpm20261203163045
+  tags: []
+  description: gitx-g2u-20261203162854
+  trafficType: user
+  rolloutStatus: Ramping
+  owners: []
