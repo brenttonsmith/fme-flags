@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest
-  description: inline-after-disable 1796314862087
+  description: gitx-g2u-20261203162425
   trafficType: user
   rolloutStatus: Ramping
   tags: []
