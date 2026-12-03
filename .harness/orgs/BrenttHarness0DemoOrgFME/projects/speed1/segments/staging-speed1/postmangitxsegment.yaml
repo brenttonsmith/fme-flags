@@ -1,6 +1,7 @@
-notFmeResource:
+fmeResource:
   entityType: SEGMENT_DEFINITION
-  segmentRef: some-other-seg
+  segmentRef: PostManGitxSegment
   environment: Staging-speed1
   status: active
-  keys: []
+  keys:
+  - gitxpm-key-a
