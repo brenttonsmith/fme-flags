@@ -3,8 +3,8 @@ fmeResource:
   flagRef: FirstFlag
   environment: Prod-speed1
   status: active
-  killed: false
-  impressionsDisabled: false
+  killed: true
+  impressionsDisabled: true
   treatments:
   - name: "on"
     baseline: false
