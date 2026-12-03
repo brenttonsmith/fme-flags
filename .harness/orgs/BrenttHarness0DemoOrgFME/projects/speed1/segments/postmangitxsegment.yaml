@@ -1,9 +1,11 @@
 fmeResource:
   entityType: SEGMENT
-  name: PostManGitxSegment
-  description: gitx-g2u-20261203163826
+  name: renamed-in-git-20261203163906
+  description: gitx-g2u-20261203163906
   trafficType: user
-  tags: []
+  tags:
+  - gitx-pm-b
+  - gitx-pm-a
   owners:
   - type: user
     id: BRu4z2WtTzKb1wic-6N6Og
