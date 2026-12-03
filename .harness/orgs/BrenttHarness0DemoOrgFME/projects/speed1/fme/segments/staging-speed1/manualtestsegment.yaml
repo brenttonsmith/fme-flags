@@ -1,0 +1,9 @@
+fmeResource:
+  entityType: SEGMENT_DEFINITION
+  segmentRef: ManualTestSegment
+  environment: Staging-speed1
+  status: active
+  keys:
+  - user-a
+  - user-c
+  - user-b
