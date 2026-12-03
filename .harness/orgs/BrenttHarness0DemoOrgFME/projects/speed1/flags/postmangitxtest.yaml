@@ -4,5 +4,6 @@ fmeResource:
   description: desc 1796314750871
   trafficType: user
   rolloutStatus: Ramping
-  tags: []
+  tags:
+  - gitxtag59574
   owners: []
