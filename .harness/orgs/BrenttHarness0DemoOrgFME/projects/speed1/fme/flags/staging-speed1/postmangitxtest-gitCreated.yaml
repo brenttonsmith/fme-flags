@@ -10,8 +10,10 @@ fmeResource:
     baseline: false
     defaultTreatment: false
     segments:
-      - name: PostManGitxSegment-gitCreated
-        type: standard_segment
+    - name: PostManGitxSegment
+      type: standard_segment
+    - name: PostManGitxSegment-gitCreated
+      type: standard_segment
   - name: "off"
     baseline: false
     defaultTreatment: true
