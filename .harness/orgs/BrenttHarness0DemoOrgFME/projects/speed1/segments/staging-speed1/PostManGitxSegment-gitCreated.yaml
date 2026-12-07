@@ -1,1 +1,6 @@
-
+fmeResource:
+  entityType: SEGMENT_DEFINITION
+  segmentRef: PostManGitxSegment-gitCreated
+  environment: Staging-speed1
+  status: active
+  keys: []
