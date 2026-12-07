@@ -3,4 +3,4 @@ fmeResource:
   segmentRef: PostManGitxSegment-gitCreated
   environment: Staging-speed1
   status: active
-  keys: []
+  keys: ["bob", "octopus", "opossum", "mule", "ship of the desert"]
