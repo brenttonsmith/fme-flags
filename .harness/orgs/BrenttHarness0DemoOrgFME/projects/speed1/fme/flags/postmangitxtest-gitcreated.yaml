@@ -1,8 +1,0 @@
-fmeResource:
-  entityType: FEATURE_FLAG
-  name: PostManGitxTest-gitCreated
-  description: This was created in git
-  trafficType: user
-  rolloutStatus: Pre-Production
-  tags: []
-  owners: []
