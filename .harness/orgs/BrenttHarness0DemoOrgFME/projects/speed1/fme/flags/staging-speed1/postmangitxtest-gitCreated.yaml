@@ -15,6 +15,8 @@ fmeResource:
       type: standard_segment
     - name: PostManGitxSegment-gitCreated
       type: standard_segment
+    - name: NonexistentSegment
+      type: standard_segment
   - name: "off"
     baseline: false
     defaultTreatment: true
