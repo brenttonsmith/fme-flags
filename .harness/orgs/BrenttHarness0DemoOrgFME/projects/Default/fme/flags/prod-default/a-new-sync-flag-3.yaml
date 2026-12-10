@@ -1,0 +1,17 @@
+fmeResource:
+  entityType: FEATURE_FLAG_DEFINITION
+  flagRef: a_new_sync_flag_3
+  environment: Prod-Default
+  status: active
+  killed: false
+  impressionsDisabled: false
+  treatments:
+  - name: "on"
+    baseline: false
+    defaultTreatment: false
+  - name: "off"
+    baseline: false
+    defaultTreatment: true
+  defaultRule:
+  - treatment: "off"
+    size: 100
