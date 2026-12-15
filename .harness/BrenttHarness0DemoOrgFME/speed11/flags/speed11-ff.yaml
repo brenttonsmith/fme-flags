@@ -1,0 +1,10 @@
+fmeResource:
+  entityType: FEATURE_FLAG
+  name: speed11_ff
+  description: description
+  trafficType: user
+  rolloutStatus: Pre-Production
+  tags: []
+  owners:
+  - type: user
+    id: RXUnxKTgSq-UDl5YlsXVjA
