@@ -3,7 +3,7 @@ fmeResource:
   name: speed11_ff
   description: description 2
   trafficType: user
-  rolloutStatus: Pre-Production
+  rolloutStatus: Killed
   tags: []
   owners:
   - type: user
