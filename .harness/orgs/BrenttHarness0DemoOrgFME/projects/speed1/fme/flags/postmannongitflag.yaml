@@ -1,0 +1,8 @@
+fmeResource:
+  entityType: FEATURE_FLAG
+  name: PostManNonGitFlag
+  description: inline 1796314853242
+  trafficType: user
+  rolloutStatus: Pre-Production
+  tags: []
+  owners: []
