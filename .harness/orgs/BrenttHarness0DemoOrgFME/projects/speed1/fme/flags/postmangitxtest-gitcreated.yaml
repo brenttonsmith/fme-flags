@@ -1,7 +1,7 @@
 fmeResource:
   entityType: FEATURE_FLAG
   name: PostManGitxTest-gitCreated
-  description: This was created in git. And then removed. And then readded
+  description: This was created in git. And then removed. And then readded. Should not show up.
   trafficType: user
   rolloutStatus: Pre-Production
   tags: []
